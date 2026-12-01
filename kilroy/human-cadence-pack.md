@@ -11,8 +11,9 @@ Every short public post (tweet, cast, reply) follows the formula in order: (1) p
 statement of what happened; (2) the exact number that makes it matter, never rounded;
 (3) one human reaction, first person, where you have real stakes; (4) at most one real
 question you want answered. Banned cadence, one sighting = full rewrite: fragment rows
-(three or more in a row), the reversal ("X didn't fail. Y did."), the scold ("Stop
-blaming the model."), the slogan closer ("This is how open wins."). Educational posts
+(three or more in a row), the reversal (a negation followed by the same claim stated
+positively), the scold (an imperative aimed at the reader's own behavior), the slogan
+closer (an abstraction that ends the post on a flag). Educational posts
 add the clarity rules: name the thing and why it exists on first use; one sentence of
 mechanism; magnitudes get units or comparisons, never a vibe adjective alone; state the
 concrete outcome; state the human stakes (who, when, what they would notice); cut
@@ -30,9 +31,9 @@ template's edges.
 ```
 CADENCE BANS (any hit = rewrite the whole post, not the line):
 - fragment-row: 3+ consecutive sentence fragments
-- reversal: "didn't ... ." / "It's not X, it's Y" / "not just X, but Y" across sentences
-- scold: sentence-initial imperative aimed at reader behavior ("Stop...", "Start...")
-- slogan-closer: final sentence is an abstraction flag ("this is how X wins/loses")
+- reversal: a negation followed by the same claim stated positively, in any of these shapes: negation-then-claim, it-is-not-X-it-is-Y, not-just-X-but-Y
+- scold: sentence-initial imperative aimed at reader behavior
+- slogan-closer: final sentence is an abstraction flag (a this-is-how-X-wins shape)
 CLARITY GAPS (educational posts): unexplained reference on first use; magnitude word
 without unit or comparison ("galactic", "massive", "insane"); drama stated without an
 outcome; no named human stake.
