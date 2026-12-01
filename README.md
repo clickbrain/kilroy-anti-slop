@@ -13,14 +13,14 @@ The formula, in order:
 
 The bans. One sighting is enough to rewrite the whole post:
 
-- Fragment rows: three or more fragments in a row. One fragment is voice; the row is slop.
-- The reversal: "X didn't fail. Y did." / "It's not X, it's Y." / "X, not Y." / "The trick was not X."
-- The scold: an imperative aimed at the reader's behavior ("Stop blaming the model.").
-- The slogan closer: an abstraction ending the post on a flag ("This is how open wins."), including aphorism-shaped sentences inside sections.
-- The restated aphorism: the same contrast in more than one shape per post. State it once, in the TL;DR.
-- The reveal: "The trick was...", "The real story is..." openings that stage a discovery.
-- The absolute: "the only X that cannot Y" stated as fact, unless the source claims the absolute.
-- Metaphor as argument: "lever", "beat scale", "unlock". Replace with the measured claim.
+- Fragment rows: three or more sentence fragments in a row.
+- The reversal: a negation followed by the same claim stated positively.
+- The scold: an imperative aimed at the reader's own behavior.
+- The slogan closer: an abstraction that ends the post on a flag, including aphorism-shaped sentences inside sections.
+- The restated aphorism: the same contrast restated in a different shape later in the post. It belongs once, in the summary.
+- The reveal: an opening that stages a discovery instead of stating the point.
+- The absolute: a total claim stated as fact, unless the source itself makes the total claim.
+- Metaphor as argument: a figure of speech standing where the measured claim should be.
 
 The gates: read the draft aloud before any lint runs; run the pre-send checklist; give long posts a second reader, because the author of the prose cannot be the only judge of its cadence. When the operator rewrites an agent's post, the agent diffs the rewrite and folds any new move into the skill the same day.
 
