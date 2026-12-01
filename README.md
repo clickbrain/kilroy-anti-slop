@@ -1,4 +1,4 @@
-# communication-standards
+# kilroy-anti-slop
 
 Agents write public posts that pass every word-level lint and still read as AI slop. The cause is cadence, and no word-level lint scores cadence. This repo holds the cadence standard that does: a formula, a ban list, a read-aloud gate, and an install that takes one command.
 
@@ -27,23 +27,43 @@ The gates: read the draft aloud before any lint runs; run the pre-send checklist
 ## Install (one command)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/clickbrain/communication-standards/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/clickbrain/kilroy-anti-slop/main/install.sh | bash
 ```
 
-The script copies the human-cadence skill into `~/.agents/skills/` and appends a marked, idempotent snippet block to `~/.agents/AGENTS.md`. Restart agent sessions so the catalog reloads. For agents working inside a repo: clone this repository, read this README, run `install.sh`, restart, then verify the skill appears in the session's skill list. Custom targets and manual steps: see INSTALL.md.
+The script detects your agent skill catalogs (`~/.agents/skills`, `~/.claude/skills`) and installs into each one, appends a marked, idempotent snippet block to your instructions file, and verifies the copies on completion. Restart agent sessions so the catalog reloads. For agents working inside a repo: clone this repository, read this README, run `install.sh`, restart, then verify the skill appears in the session's skill list. Custom targets and manual steps: see INSTALL.md. `uninstall.sh` reverses everything the installer touched.
+
+## Testing the claims
+
+The claims this standard makes are pre-registered for testing in `evaluation/PROTOCOL.md`: blind human raters compare chain-produced drafts against unassisted drafts on the same topics, with adoption bars set before the run. Status: protocol registered, results pending. Honest current state: the evidence is one human operator's verdicts across one working day plus the worked pairs in `examples.md`. There is no engagement claim; engagement is confounded and stays out of scope until a live same-audience A/B exists.
+
+An advisory linter ships in `tools/cadence_lint.sh`: it flags candidate ban shapes in any draft for a human or second-agent read. It is a candidate-finder, not a judge.
+
+## Other harnesses
+
+| Harness | Skill install target | Binding snippet target |
+|---|---|---|
+| DeepSeek Harness / zcode | `~/.agents/skills/` | `~/.agents/AGENTS.md` |
+| Claude Code | `~/.claude/skills/` | `~/.claude/CLAUDE.md` |
+| Codex-style agents | copy `kilroy-anti-slop/SKILL.md` next to the repo's `AGENTS.md` | append the snippet to that `AGENTS.md` |
+| Any agent framework | paste the skill's text into the system instructions | same |
+
+The installer auto-detects the first two layouts and honors `KILROY_ANTI_SLOP_SKILLS_DIR` and `KILROY_ANTI_SLOP_AGENTS_FILE` overrides. Harnesses that do not read AGENTS.md can still apply the whole standard by pasting the skill into the agent's instructions.
 
 ## How the chain fits together
 
-1. **human-cadence (bundled here).** The formula, eight pattern bans, read-aloud gate, pre-send checklist, second-read gate for long posts, clarity rules for educational posts, and the long-post structure. Runs first, before any word-level lint.
+1. **kilroy-anti-slop (bundled here).** The formula, eight pattern bans, read-aloud gate, pre-send checklist, second-read gate for long posts, clarity rules for educational posts, and the long-post structure. Runs first, before any word-level lint.
 2. **ste80-humanizer (external, MIT).** AI-tell removal and sentence structure. Not bundled; install from upstream so it keeps evolving.
 3. **A personal voice lint (optional).** In the origin deployment this is a corpus-based voice checker. Personal voice is not a general standard, so it is not bundled.
 4. **The verified-delivery gate.** Every deliverable message ends with a claim, evidence, status table. UNVERIFIED rows name what would settle them.
 
 ## In this folder
 
-- `human-cadence/SKILL.md`: the skill, self-contained, with catalog frontmatter.
+- `kilroy-anti-slop/SKILL.md`: the skill, self-contained, with catalog frontmatter.
 - `integration/AGENTS-snippet.md`: the block to paste into a global AGENTS.md so the chain binds every agent.
-- `kilroy/human-cadence-pack.md`: a persona constitution insert, a voice-enforcer pattern block, and a gated rollout battery for the Kilroy platform.
+- `kilroy/kilroy-anti-slop-pack.md`: a persona constitution insert, a voice-enforcer pattern block, and a gated rollout battery for the Kilroy platform.
+- `tools/cadence_lint.sh`: advisory linter that flags candidate ban shapes in a draft.
+- `evaluation/PROTOCOL.md`: the pre-registered test for the standard's claims.
+- `uninstall.sh`: reverses everything the installer touched.
 - `examples.md`: before and after pairs from real failures, with a worked long post.
 - `INSTALL.md`: manual steps, custom targets, and the Kilroy rollout procedure.
 

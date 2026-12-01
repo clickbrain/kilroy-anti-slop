@@ -1,9 +1,9 @@
 # AGENTS.md snippet (paste into your global AGENTS.md)
 
 ```markdown
-## Communication standards (human-cadence)
+## Communication standards (kilroy-anti-slop)
 
-- Run the `human-cadence` skill (formula, four cadence bans, read-aloud gate, clarity rules, long form) before any post, tweet, reply, cast or long post leaves an agent's hands on the operator's behalf. Its read-aloud gate runs before the word-level lints; lint-clean is not voice-clean.
+- Run the `kilroy-anti-slop` skill (formula, four cadence bans, read-aloud gate, clarity rules, long form) before any post, tweet, reply, cast or long post leaves an agent's hands on the operator's behalf. Its read-aloud gate runs before the word-level lints; lint-clean is not voice-clean.
 - The formula, in order: (1) plain statement of what happened; (2) the exact number that makes it matter, never rounded; (3) one human reaction, first person, where there are real stakes; (4) at most one real question, one the author wants answered, or none.
 - Banned cadence, one sighting means a full redraft: fragment rows (three or more sentence fragments in a row), the reversal (a negation followed by the same claim stated positively), the scold (an imperative aimed at the reader's own behavior), the slogan closer (an abstraction that ends the post on a flag), the restated aphorism (the same contrast appearing again in a second shape), the reveal (an opening that stages a discovery), the absolute (a total claim stated as fact), and metaphor used in place of a measured claim. Shape definitions live in the skill.
 - Educational posts must clear the clarity rules: name the thing and why it exists on first use; one sentence of mechanism; magnitudes get units or comparisons, never a vibe adjective alone; state the concrete outcome; state the human stakes (who, when, what they would notice); cut self-referential filler; delete any sentence that would still stand if the reader learned nothing.

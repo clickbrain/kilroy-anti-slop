@@ -1,5 +1,5 @@
 ---
-name: human-cadence
+name: kilroy-anti-slop
 description: |
   The post formula that keeps short public writing (posts, tweets, replies, casts)
   out of AI-slop cadence, and makes educational posts actually explain. Run it before
@@ -7,7 +7,7 @@ description: |
   "sounds like AI" even after word-level lints pass.
 ---
 
-# human-cadence
+# kilroy-anti-slop
 
 A draft can pass every word-level check and still read as machine writing because of its rhythm.
 

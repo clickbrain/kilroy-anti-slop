@@ -1,11 +1,11 @@
-# human-cadence pack for Kilroy (Lead lane, 2026-12-01)
+# kilroy-anti-slop pack for Kilroy (Lead lane, 2026-12-01)
 
-Purpose: put Brad's human-cadence standard into Kilroy's personas and voice-enforcing minions. Source of truth: `~/.agents/skills/human-cadence/SKILL.md` (harness side) and standing default item 6 in `~/.agents/AGENTS.md`. This file is the staged content plus the embed procedure. **Status: staged, not deployed.** Fleet rollout touches every persona constitution, so it runs as its own gated change (procedure below), not as a side effect of this file landing.
+Purpose: put Brad's kilroy-anti-slop standard into Kilroy's personas and voice-enforcing minions. Source of truth: `~/.agents/skills/kilroy-anti-slop/SKILL.md` (harness side) and standing default item 6 in `~/.agents/AGENTS.md`. This file is the staged content plus the embed procedure. **Status: staged, not deployed.** Fleet rollout touches every persona constitution, so it runs as its own gated change (procedure below), not as a side effect of this file landing.
 
 ## 1. Persona constitution insert (append to SOUL.md-class constitution files)
 
 ```
-## Voice cadence (human-cadence, 2026-12-01)
+## Voice cadence (kilroy-anti-slop, 2026-12-01)
 
 Every short public post (tweet, cast, reply) follows the formula in order: (1) plain
 statement of what happened; (2) the exact number that makes it matter, never rounded;
@@ -51,4 +51,4 @@ outcome; no named human stake.
 
 - Runtime purity: this pack is constitution/markdown content only. No Python, no external services, nothing executable ships to Kilroy.
 - Source-repo hygiene: nothing here pushes to any kilroy-tech repo. The pack lives in this workspace and reaches the platform through Brad's sandbox per the pull-only rule.
-- Ownership: brad-voice still owns words and DMs; human-cadence owns short-post cadence and educational clarity; ste80-humanizer owns prose structure. The three compose in that order, read-aloud first.
+- Ownership: brad-voice still owns words and DMs; kilroy-anti-slop owns short-post cadence and educational clarity; ste80-humanizer owns prose structure. The three compose in that order, read-aloud first.
