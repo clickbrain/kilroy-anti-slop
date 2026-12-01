@@ -8,7 +8,7 @@ Before:
 
 > Gemma 4 weights dropped and the 4-bit MLX build is already on Hugging Face. It's multimodal, Apache 2.0, and it runs on a Mac tonight without an API key or a bill. Pull it and tell me how it runs on yours.
 
-What is wrong: it lists features and never says why any of them matter to the reader. "Multimodal, Apache 2.0" are spec-sheet words. The post fails the owner's test: either it is not important, or it failed to say why it is important. Both are the same defect in the reader's experience.
+What is wrong: it lists features and never says why any of them matter to the reader. "Multimodal, Apache 2.0" are spec-sheet words. The post fails the operator.s test: either it is not important, or it failed to say why it is important. Both are the same defect in the reader's experience.
 
 After:
 
@@ -30,9 +30,9 @@ After:
 
 What changed: full sentences, the mechanism stated (the loop: tools and context), the consequence stated (scores measure the pair), and the scold replaced by information.
 
-## Example 3: the long post (the owner's own rewrite, annotated)
+## Example 3: the long post (the operator.s own rewrite, annotated)
 
-The owner combined the short and long formats into one artifact. His structure, step by step:
+The operator combined the short and long formats into one artifact. His structure, step by step:
 
 1. Open by naming the reader's state: "Are you confused about the cryptography news out of Anthropic today? Here's an explanation." The audience call is earned here: it names a real confusion.
 2. Make the most vivid sourced quote the hook: "Galactic Impact" as the section title.

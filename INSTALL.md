@@ -24,4 +24,4 @@ Follow `kilroy/human-cadence-pack.md` in order. The non-negotiables:
 
 ## Version control
 
-Version whatever directory holds the skills. The origin deployment versions `~/.agents` as a private repo (github.com/clickbrain/agents-config) and commits on every change.
+Version whatever directory holds the skills, and commit on every change so the standard's own history stays auditable.
