@@ -63,4 +63,8 @@ Diff your draft against the rewrite and name the move. If the move is new, add i
 
 Write the short post first, then reuse it: the short post is the TL;DR block of the long one. Open by naming the reader's state when the topic is confusing ("Are you confused about X? Here's an explanation."). That audience call is allowed when it names a real confusion; the hollow version ("For anyone who...", "For anyone building...") stays out. Structure the long form as labeled mini-sections, each answering one reader question in reading order: Background, What the researchers actually learned, Why it matters. A vivid sourced quote can be the section hook. End on the largest true stake, in first person. Information budget: every labeled section carries at least one fact absent from every earlier section, and the central contrast appears exactly once, in the TL;DR.
 
+## Configuration
+
+The skill works standalone after install; no configuration is required. Optional upgrades (a structure pass with ste80-humanizer, a personal voice lint built from past posts) and their copy-paste setup prompts live in the repository's SETUP.md.
+
 Origin: Brad's orders, 2026-12-01: the digest-posts slop verdict (lesson #562, the formula and bans), the tweet-autopsy verdict (the clarity rules), and Brad's own long-post rewrite (the long-form section). Shape set by ponytail review (ponytail-cadence/review.md): the template-question and audience-call bans were cut, the process folded into the read-aloud gate, and the fidelity clause folded into the fragment-row ban.
