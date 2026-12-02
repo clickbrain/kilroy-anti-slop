@@ -7,6 +7,24 @@ set -euo pipefail
 SRC_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SKILL_NAME="kilroy-anti-slop"
 
+# Copilot mode: installs the GitHub Copilot files into a repository's .github folder.
+# Usage: install.sh --copilot [target-repo-dir]   (default target: current directory)
+if [ "${1:-}" = "--copilot" ]; then
+  TARGET_REPO="${2:-$PWD}"
+  mkdir -p "$TARGET_REPO/.github/instructions" "$TARGET_REPO/.github/prompts" "$TARGET_REPO/.github/chatmodes"
+  cp "$SRC_DIR/copilot/copilot-instructions.md" "$TARGET_REPO/.github/copilot-instructions.md"
+  cp "$SRC_DIR/copilot/instructions/kilroy-anti-slop.instructions.md" "$TARGET_REPO/.github/instructions/kilroy-anti-slop.instructions.md"
+  cp "$SRC_DIR/copilot/prompts/kilroy-anti-slop.prompt.md" "$TARGET_REPO/.github/prompts/kilroy-anti-slop.prompt.md"
+  cp "$SRC_DIR/copilot/chatmodes/kilroy-anti-slop.chatmode.md" "$TARGET_REPO/.github/chatmodes/kilroy-anti-slop.chatmode.md"
+  echo "Copilot files installed -> $TARGET_REPO/.github/"
+  echo "  copilot-instructions.md      applies the standard to every Copilot request in this repo"
+  echo "  instructions/…instructions.md  applies it to markdown edits (scoped by applyTo glob)"
+  echo "  prompts/…prompt.md             call it in Copilot Chat: #kilroy-anti-slop"
+  echo "  chatmodes/…chatmode.md         pick 'kilroy-anti-slop' in the chat mode picker"
+  echo "Commit the .github folder so the whole team and the Copilot coding agent get it."
+  exit 0
+fi
+
 # Detect skill catalog directories (override: KILROY_ANTI_SLOP_SKILLS_DIR)
 declare -a TARGETS
 if [ -n "${KILROY_ANTI_SLOP_SKILLS_DIR:-}" ]; then

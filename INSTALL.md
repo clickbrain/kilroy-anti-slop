@@ -25,3 +25,7 @@ Follow `kilroy/kilroy-anti-slop-pack.md` in order. The non-negotiables:
 ## Version control
 
 Version whatever directory holds the skills, and commit on every change so the standard's own history stays auditable.
+
+## GitHub Copilot
+
+Run `bash install.sh --copilot <repo-dir>` from a clone of this repository (or pipe the installer and pass the flag). It writes four files into the repository's `.github/` folder: `copilot-instructions.md` (automatic on every Copilot request), `instructions/kilroy-anti-slop.instructions.md` (applies to markdown edits), `prompts/kilroy-anti-slop.prompt.md` (call it in chat with `#kilroy-anti-slop`), and `chatmodes/kilroy-anti-slop.chatmode.md` (a drafting mode in the chat picker). Commit the `.github/` folder so the team and the Copilot coding agent get the standard. Uninstall by deleting those four files.
